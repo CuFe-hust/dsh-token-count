@@ -1,0 +1,9 @@
+# DeepSeek platform session token (sensitive — never commit this file)
+deepseek-platform.json
+
+# macOS
+.DS_Store
+
+# editors / OS
+*.swp
+.env
